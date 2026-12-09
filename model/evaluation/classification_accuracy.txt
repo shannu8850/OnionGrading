@@ -1,0 +1,8 @@
+Total images: 240
+Correct predictions: 205
+Overall accuracy: 85.42%
+Balanced accuracy: 85.42%
+A accuracy: 91.67%
+B accuracy: 78.33%
+C accuracy: 76.67%
+D accuracy: 95.00%
