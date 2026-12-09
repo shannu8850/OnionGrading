@@ -260,7 +260,7 @@ Interactive API documentation is available at `/docs`.
 
 **Jaganmohan Reddy**
 
-- GitHub: [@jagan11421](https://github.com/jagan11421)
+- GitHub: [@shannu8850](https://github.com/shannu8850)
 
 ## 📄 License
 
